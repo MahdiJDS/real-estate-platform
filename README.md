@@ -332,11 +332,25 @@ RealNest was developed as a professional full-stack application to demonstrate p
 
 # 👨‍💻 Author
 
-Developed by **Mahdi**
+**Mahdi Jahed Dizaji**  
 
-Computer Engineering Student
-Full Stack Developer
+RealNest was designed and developed by **Mahdi Jahed Dizaji**, a
+Frontend-focused Full-Stack Developer and Computer Engineering Student
+focused on building scalable and modern web applications.
+
+The project demonstrates practical experience with modern frontend
+architecture, backend API development, authentication, database
+management, and full-stack application design.
+
+### 🌐 Portfolio
+
+[mahdijds.vercel.app](https://mahdijds.vercel.app/)
+
+### 💻 GitHub
+
+[github.com/MahdiJDS](https://github.com/MahdiJDS)
 
 ---
 
 ⭐ If you find this project interesting, feel free to explore the code and follow the development journey.
+
