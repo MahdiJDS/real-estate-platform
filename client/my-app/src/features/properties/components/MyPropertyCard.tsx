@@ -19,7 +19,7 @@ export function MyPropertyCard({ property }: Props) {
             <div className="relative h-56 w-full">
 
                 <Image
-                    src={property.imageUrl ?? "/file.jpg"}
+                    src={property.imageUrl ?? "/file.svg"}
                     alt={property.title}
                     fill
                     className="object-cover"
