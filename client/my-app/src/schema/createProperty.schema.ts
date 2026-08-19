@@ -44,9 +44,8 @@ export const createPropertySchema = z.object({
     area: optionalNumber(
         z.number()
             .int()
-            .min(1, "Area must be greater than 0")
+            .min(0, "Area must be greater than 0")
     ),
-
 
     bedrooms: optionalNumber(
         z.number()
