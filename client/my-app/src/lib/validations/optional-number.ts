@@ -6,6 +6,8 @@ export const optionalNumber = (schema: z.ZodNumber) =>
             if (value === "" || value === undefined) {
                 return undefined;
             }
+
+            return value;
         },
         schema.optional()
     );
